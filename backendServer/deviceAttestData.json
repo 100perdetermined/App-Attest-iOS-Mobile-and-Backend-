@@ -1,0 +1,202 @@
+{
+  "FnKPexP27IrHlklMZ2ojOlNBmozXIxxhuo2jRrRHXaI=": {
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEfEV2xIJP2boQL+CGInSIbTdD4EUu\np2YsiY0irZKGTSm7ISYBubU46dOYnwJoPzUwvZLC8PMCVSiTg/wJZWA09A==\n-----END PUBLIC KEY-----\n",
+    "device_posture": {
+      "unknown_<ObjectIdentifier(oid=2.5.29.19, name=basicConstraints)>": "<BasicConstraints(ca=False, path_length=None)>",
+      "unknown_<ObjectIdentifier(oid=2.5.29.15, name=keyUsage)>": "<KeyUsage(digital_signature=True, content_commitment=True, key_encipherment=True, data_encipherment=True, key_agreement=False, key_cert_sign=False, crl_sign=False, encipher_only=False, decipher_only=False)>",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.5, name=Unknown OID)>": "308189a40302010abf893003020101bf893103020100bf893203020101bf893303020101bf89342a04284a3557414637383532352e636f6d2e70726f74656374696f6e2e73646b2e43656e737573504f4332a5060404736b7320bf893603020105bf893703020100bf893903020100bf893a03020100bf893b03020100aa03020100bf893c060204736b7320",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.7, name=Unknown OID)>": "3081bcbf8a7806040431382e35bf885003020102bf8a79090407312e302e313938bf8a7b0704053232463736bf8a7c06040431382e35bf8a7d06040431382e35bf8a7e03020100bf8a7f03020100bf8b0003020100bf8b0103020100bf8b0203020100bf8b0303020100bf8b0403020101bf8b0503020100bf8b0a0f040d32322e362e37362e302e302c30bf8b0b0f040d32322e362e37362e302e302c30bf8b0c0f040d32322e362e37362e302e302c30bf88020a04086970686f6e656f73",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.2, name=Unknown OID)>": "3024a122042087cfca3de82a8ffac6d7c0057676cdc76aa23332cc8498e31ad717c1c1895ab3",
+      "certificate_subject": "<Name(CN=16728f7b13f6ec8ac796494c676a233a53419a8cd7231c61ba8da346b4475da2,OU=AAA Certification,O=Apple Inc.,ST=California)>",
+      "certificate_issuer": "<Name(CN=Apple App Attestation CA 1,O=Apple Inc.,ST=California)>",
+      "certificate_valid_from": "2025-10-07T06:14:15",
+      "certificate_valid_to": "2026-09-09T08:26:15",
+      "certificate_serial_number": "1759904055078",
+      "rp_id_hash": "f8ccebff7a3acbe833f7105b559ff6e5c6b9fc41237a923f9c7cd34d7d6a46d9",
+      "flags": 64,
+      "sign_count": 0,
+      "aaguid": "617070617474657374646576656c6f70",
+      "attested_credential_data_present": true
+    }
+  },
+  "User:pass": {
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEPZHXXLn2CQcyZlLzXfVcbBi1zA6D\nDQr3YaG+jkO4Bba64P3JOMHZ7zgk9U7M/RYZGt0Z59XqWJNEMEpMbt1Cmw==\n-----END PUBLIC KEY-----\n",
+    "others": {
+      "unknown_<ObjectIdentifier(oid=2.5.29.19, name=basicConstraints)>": "<BasicConstraints(ca=False, path_length=None)>",
+      "unknown_<ObjectIdentifier(oid=2.5.29.15, name=keyUsage)>": "<KeyUsage(digital_signature=True, content_commitment=True, key_encipherment=True, data_encipherment=True, key_agreement=False, key_cert_sign=False, crl_sign=False, encipher_only=False, decipher_only=False)>",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.5, name=Unknown OID)>": "308189a40302010abf893003020101bf893103020100bf893203020101bf893303020101bf89342a04284a3557414637383532352e636f6d2e70726f74656374696f6e2e73646b2e43656e737573504f4332a5060404736b7320bf893603020105bf893703020100bf893903020100bf893a03020100bf893b03020100aa03020100bf893c060204736b7320",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.7, name=Unknown OID)>": "3081bcbf8a7806040431382e35bf885003020102bf8a79090407312e302e313938bf8a7b0704053232463736bf8a7c06040431382e35bf8a7d06040431382e35bf8a7e03020100bf8a7f03020100bf8b0003020100bf8b0103020100bf8b0203020100bf8b0303020100bf8b0403020101bf8b0503020100bf8b0a0f040d32322e362e37362e302e302c30bf8b0b0f040d32322e362e37362e302e302c30bf8b0c0f040d32322e362e37362e302e302c30bf88020a04086970686f6e656f73",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.2, name=Unknown OID)>": "3024a1220420e981b5632c51c8c2dd318dcd448ab3523a2945903e85c375dc599b1efac1091b",
+      "certificate_subject": "<Name(CN=5f63050253be478b0fe59c5ac3d9188cf7409273cbc4b0c580d36981b049aa7d,OU=AAA Certification,O=Apple Inc.,ST=California)>",
+      "certificate_issuer": "<Name(CN=Apple App Attestation CA 1,O=Apple Inc.,ST=California)>",
+      "certificate_valid_from": "2025-10-07T06:47:25",
+      "certificate_valid_to": "2026-04-15T14:18:25",
+      "certificate_serial_number": "1759906045630",
+      "rp_id_hash": "f8ccebff7a3acbe833f7105b559ff6e5c6b9fc41237a923f9c7cd34d7d6a46d9",
+      "flags": 64,
+      "sign_count": 0,
+      "aaguid": "617070617474657374646576656c6f70",
+      "attested_credential_data_present": true
+    }
+  },
+  "903KwQ5qBnt1e9Dp/xsltkFuke1MgjzXZQUAIwEd7rc=": {
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEenuI5EjYL7Kt4aCVNGW/8HAMwqPq\nXgp9fN1Gpc318ViLZnt3bG3QlZk784UUnJWcbc9PXs3XdEM/R2T8y9Zdvw==\n-----END PUBLIC KEY-----\n",
+    "device_posture": {
+      "unknown_<ObjectIdentifier(oid=2.5.29.19, name=basicConstraints)>": "<BasicConstraints(ca=False, path_length=None)>",
+      "unknown_<ObjectIdentifier(oid=2.5.29.15, name=keyUsage)>": "<KeyUsage(digital_signature=True, content_commitment=True, key_encipherment=True, data_encipherment=True, key_agreement=False, key_cert_sign=False, crl_sign=False, encipher_only=False, decipher_only=False)>",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.5, name=Unknown OID)>": "308189a40302010abf893003020101bf893103020100bf893203020101bf893303020101bf89342a04284a3557414637383532352e636f6d2e70726f74656374696f6e2e73646b2e43656e737573504f4332a5060404736b7320bf893603020105bf893703020100bf893903020100bf893a03020100bf893b03020100aa03020100bf893c060204736b7320",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.7, name=Unknown OID)>": "3081bcbf8a7806040431382e35bf885003020102bf8a79090407312e302e313938bf8a7b0704053232463736bf8a7c06040431382e35bf8a7d06040431382e35bf8a7e03020100bf8a7f03020100bf8b0003020100bf8b0103020100bf8b0203020100bf8b0303020100bf8b0403020101bf8b0503020100bf8b0a0f040d32322e362e37362e302e302c30bf8b0b0f040d32322e362e37362e302e302c30bf8b0c0f040d32322e362e37362e302e302c30bf88020a04086970686f6e656f73",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.2, name=Unknown OID)>": "3024a122042010da4c8088b9a08e11d6784a3bf3b104fef10d0d3a4e28e20ad70ab9ff9da939",
+      "certificate_subject": "<Name(CN=f74dcac10e6a067b757bd0e9ff1b25b6416e91ed4c823cd765050023011deeb7,OU=AAA Certification,O=Apple Inc.,ST=California)>",
+      "certificate_issuer": "<Name(CN=Apple App Attestation CA 1,O=Apple Inc.,ST=California)>",
+      "certificate_valid_from": "2025-10-07T06:17:14",
+      "certificate_valid_to": "2026-07-10T20:59:14",
+      "certificate_serial_number": "1759904234168",
+      "rp_id_hash": "f8ccebff7a3acbe833f7105b559ff6e5c6b9fc41237a923f9c7cd34d7d6a46d9",
+      "flags": 64,
+      "sign_count": 0,
+      "aaguid": "617070617474657374646576656c6f70",
+      "attested_credential_data_present": true
+    }
+  },
+  "+CIyhV33Q82izf+p86ZHR/FwbZEVPZJTPApd9ZI9BG0=": {
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEvRN2UYbp6YtEXT22RbgEfgcoTXsd\nXoPoaAjXbe0DotjjA+d90gQLhwhpsXT2UAmIpIuwg+g4zIMsJWua/7pgTg==\n-----END PUBLIC KEY-----\n",
+    "device_posture": {
+      "unknown_<ObjectIdentifier(oid=2.5.29.19, name=basicConstraints)>": "<BasicConstraints(ca=False, path_length=None)>",
+      "unknown_<ObjectIdentifier(oid=2.5.29.15, name=keyUsage)>": "<KeyUsage(digital_signature=True, content_commitment=True, key_encipherment=True, data_encipherment=True, key_agreement=False, key_cert_sign=False, crl_sign=False, encipher_only=False, decipher_only=False)>",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.5, name=Unknown OID)>": "308189a40302010abf893003020101bf893103020100bf893203020101bf893303020101bf89342a04284a3557414637383532352e636f6d2e70726f74656374696f6e2e73646b2e43656e737573504f4332a5060404736b7320bf893603020105bf893703020100bf893903020100bf893a03020100bf893b03020100aa03020100bf893c060204736b7320",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.7, name=Unknown OID)>": "3081bcbf8a7806040431382e35bf885003020102bf8a79090407312e302e313938bf8a7b0704053232463736bf8a7c06040431382e35bf8a7d06040431382e35bf8a7e03020100bf8a7f03020100bf8b0003020100bf8b0103020100bf8b0203020100bf8b0303020100bf8b0403020101bf8b0503020100bf8b0a0f040d32322e362e37362e302e302c30bf8b0b0f040d32322e362e37362e302e302c30bf8b0c0f040d32322e362e37362e302e302c30bf88020a04086970686f6e656f73",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.2, name=Unknown OID)>": "3024a12204201b78dd11f50c7da64afe72a846acbc7461c413cd27b1e1ca8602954919e7b201",
+      "certificate_subject": "<Name(CN=f82232855df743cda2cdffa9f3a64747f1706d91153d92533c0a5df5923d046d,OU=AAA Certification,O=Apple Inc.,ST=California)>",
+      "certificate_issuer": "<Name(CN=Apple App Attestation CA 1,O=Apple Inc.,ST=California)>",
+      "certificate_valid_from": "2025-10-07T06:17:39",
+      "certificate_valid_to": "2026-07-24T21:40:39",
+      "certificate_serial_number": "1759904259581",
+      "rp_id_hash": "f8ccebff7a3acbe833f7105b559ff6e5c6b9fc41237a923f9c7cd34d7d6a46d9",
+      "flags": 64,
+      "sign_count": 0,
+      "aaguid": "617070617474657374646576656c6f70",
+      "attested_credential_data_present": true
+    }
+  },
+  "EftLxy4CNYMqPLgWrYXo8071YCz3BjmtcPThBg0UEoU=": {
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEraq8HjudPq4PraJBUFwWn9UplmYR\nZurDnV+5CnDhOfkICBeNbJH7k4aIgLnA2Nbt2+hVWFP40EogF/0XYHjWzw==\n-----END PUBLIC KEY-----\n",
+    "device_posture": {
+      "unknown_<ObjectIdentifier(oid=2.5.29.19, name=basicConstraints)>": "<BasicConstraints(ca=False, path_length=None)>",
+      "unknown_<ObjectIdentifier(oid=2.5.29.15, name=keyUsage)>": "<KeyUsage(digital_signature=True, content_commitment=True, key_encipherment=True, data_encipherment=True, key_agreement=False, key_cert_sign=False, crl_sign=False, encipher_only=False, decipher_only=False)>",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.5, name=Unknown OID)>": "308189a40302010abf893003020101bf893103020100bf893203020101bf893303020101bf89342a04284a3557414637383532352e636f6d2e70726f74656374696f6e2e73646b2e43656e737573504f4332a5060404736b7320bf893603020105bf893703020100bf893903020100bf893a03020100bf893b03020100aa03020100bf893c060204736b7320",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.7, name=Unknown OID)>": "3081bcbf8a7806040431382e35bf885003020102bf8a79090407312e302e313938bf8a7b0704053232463736bf8a7c06040431382e35bf8a7d06040431382e35bf8a7e03020100bf8a7f03020100bf8b0003020100bf8b0103020100bf8b0203020100bf8b0303020100bf8b0403020101bf8b0503020100bf8b0a0f040d32322e362e37362e302e302c30bf8b0b0f040d32322e362e37362e302e302c30bf8b0c0f040d32322e362e37362e302e302c30bf88020a04086970686f6e656f73",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.2, name=Unknown OID)>": "3024a1220420d799e08e44e998fac43f0896eb275bec801e9efc8508dda96989ffe9afe64a6d",
+      "certificate_subject": "<Name(CN=11fb4bc72e0235832a3cb816ad85e8f34ef5602cf70639ad70f4e1060d141285,OU=AAA Certification,O=Apple Inc.,ST=California)>",
+      "certificate_issuer": "<Name(CN=Apple App Attestation CA 1,O=Apple Inc.,ST=California)>",
+      "certificate_valid_from": "2025-10-07T06:19:32",
+      "certificate_valid_to": "2026-06-20T03:15:32",
+      "certificate_serial_number": "1759904372315",
+      "rp_id_hash": "f8ccebff7a3acbe833f7105b559ff6e5c6b9fc41237a923f9c7cd34d7d6a46d9",
+      "flags": 64,
+      "sign_count": 0,
+      "aaguid": "617070617474657374646576656c6f70",
+      "attested_credential_data_present": true
+    }
+  },
+  "Gts4+TpR7p/w/OHGtq4b+PSDJ9brGaTLmz2YQ2aEQVA=": {
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEvJGlfWX+tsndpe84wE6YDROfS2BZ\nhrCOFSu3y5P1ySra8L5OUzXlEWsXFnpDZQSJfpA1U49Lnnl/dUrqrcJS9Q==\n-----END PUBLIC KEY-----\n",
+    "device_posture": {
+      "unknown_<ObjectIdentifier(oid=2.5.29.19, name=basicConstraints)>": "<BasicConstraints(ca=False, path_length=None)>",
+      "unknown_<ObjectIdentifier(oid=2.5.29.15, name=keyUsage)>": "<KeyUsage(digital_signature=True, content_commitment=True, key_encipherment=True, data_encipherment=True, key_agreement=False, key_cert_sign=False, crl_sign=False, encipher_only=False, decipher_only=False)>",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.5, name=Unknown OID)>": "308189a40302010abf893003020101bf893103020100bf893203020101bf893303020101bf89342a04284a3557414637383532352e636f6d2e70726f74656374696f6e2e73646b2e43656e737573504f4332a5060404736b7320bf893603020105bf893703020100bf893903020100bf893a03020100bf893b03020100aa03020100bf893c060204736b7320",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.7, name=Unknown OID)>": "3081bcbf8a7806040431382e35bf885003020102bf8a79090407312e302e313938bf8a7b0704053232463736bf8a7c06040431382e35bf8a7d06040431382e35bf8a7e03020100bf8a7f03020100bf8b0003020100bf8b0103020100bf8b0203020100bf8b0303020100bf8b0403020101bf8b0503020100bf8b0a0f040d32322e362e37362e302e302c30bf8b0b0f040d32322e362e37362e302e302c30bf8b0c0f040d32322e362e37362e302e302c30bf88020a04086970686f6e656f73",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.2, name=Unknown OID)>": "3024a12204209d3c8c82aa3ca3a0c00648247496dbefd7a0c704e291b1d8d263ed9ab39bb80e",
+      "certificate_subject": "<Name(CN=1adb38f93a51ee9ff0fce1c6b6ae1bf8f48327d6eb19a4cb9b3d984366844150,OU=AAA Certification,O=Apple Inc.,ST=California)>",
+      "certificate_issuer": "<Name(CN=Apple App Attestation CA 1,O=Apple Inc.,ST=California)>",
+      "certificate_valid_from": "2025-10-07T06:31:47",
+      "certificate_valid_to": "2026-08-18T22:05:47",
+      "certificate_serial_number": "1759905107217",
+      "rp_id_hash": "f8ccebff7a3acbe833f7105b559ff6e5c6b9fc41237a923f9c7cd34d7d6a46d9",
+      "flags": 64,
+      "sign_count": 0,
+      "aaguid": "617070617474657374646576656c6f70",
+      "attested_credential_data_present": true
+    }
+  },
+  "QzR7BUYzeB0hqT7NUTMga52LgITUM7KUXrb9l83fU/Y=": {
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE3TTC+kibulNSQIMuhngC1v0YbYwD\nBiPD/kbnMSLJGOfvkvBb7CgVgfCvvnYoTYYKSaJSaNWD43U/8mD/pCl8zg==\n-----END PUBLIC KEY-----\n",
+    "device_posture": {
+      "unknown_<ObjectIdentifier(oid=2.5.29.19, name=basicConstraints)>": "<BasicConstraints(ca=False, path_length=None)>",
+      "unknown_<ObjectIdentifier(oid=2.5.29.15, name=keyUsage)>": "<KeyUsage(digital_signature=True, content_commitment=True, key_encipherment=True, data_encipherment=True, key_agreement=False, key_cert_sign=False, crl_sign=False, encipher_only=False, decipher_only=False)>",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.5, name=Unknown OID)>": "308189a40302010abf893003020101bf893103020100bf893203020101bf893303020101bf89342a04284a3557414637383532352e636f6d2e70726f74656374696f6e2e73646b2e43656e737573504f4332a5060404736b7320bf893603020105bf893703020100bf893903020100bf893a03020100bf893b03020100aa03020100bf893c060204736b7320",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.7, name=Unknown OID)>": "3081bcbf8a7806040431382e35bf885003020102bf8a79090407312e302e313938bf8a7b0704053232463736bf8a7c06040431382e35bf8a7d06040431382e35bf8a7e03020100bf8a7f03020100bf8b0003020100bf8b0103020100bf8b0203020100bf8b0303020100bf8b0403020101bf8b0503020100bf8b0a0f040d32322e362e37362e302e302c30bf8b0b0f040d32322e362e37362e302e302c30bf8b0c0f040d32322e362e37362e302e302c30bf88020a04086970686f6e656f73",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.2, name=Unknown OID)>": "3024a1220420d689e27418097f93339799f89dee2269c74cdd704428ffb38fa3ab40ab3e5672",
+      "certificate_subject": "<Name(CN=43347b054633781d21a93ecd5133206b9d8b8084d433b2945eb6fd97cddf53f6,OU=AAA Certification,O=Apple Inc.,ST=California)>",
+      "certificate_issuer": "<Name(CN=Apple App Attestation CA 1,O=Apple Inc.,ST=California)>",
+      "certificate_valid_from": "2025-10-07T06:34:23",
+      "certificate_valid_to": "2026-05-07T09:38:23",
+      "certificate_serial_number": "1759905263992",
+      "rp_id_hash": "f8ccebff7a3acbe833f7105b559ff6e5c6b9fc41237a923f9c7cd34d7d6a46d9",
+      "flags": 64,
+      "sign_count": 0,
+      "aaguid": "617070617474657374646576656c6f70",
+      "attested_credential_data_present": true
+    }
+  },
+  "X2MFAlO+R4sP5Zxaw9kYjPdAknPLxLDFgNNpgbBJqn0=": {
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEPZHXXLn2CQcyZlLzXfVcbBi1zA6D\nDQr3YaG+jkO4Bba64P3JOMHZ7zgk9U7M/RYZGt0Z59XqWJNEMEpMbt1Cmw==\n-----END PUBLIC KEY-----\n",
+    "device_posture": {
+      "unknown_<ObjectIdentifier(oid=2.5.29.19, name=basicConstraints)>": "<BasicConstraints(ca=False, path_length=None)>",
+      "unknown_<ObjectIdentifier(oid=2.5.29.15, name=keyUsage)>": "<KeyUsage(digital_signature=True, content_commitment=True, key_encipherment=True, data_encipherment=True, key_agreement=False, key_cert_sign=False, crl_sign=False, encipher_only=False, decipher_only=False)>",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.5, name=Unknown OID)>": "308189a40302010abf893003020101bf893103020100bf893203020101bf893303020101bf89342a04284a3557414637383532352e636f6d2e70726f74656374696f6e2e73646b2e43656e737573504f4332a5060404736b7320bf893603020105bf893703020100bf893903020100bf893a03020100bf893b03020100aa03020100bf893c060204736b7320",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.7, name=Unknown OID)>": "3081bcbf8a7806040431382e35bf885003020102bf8a79090407312e302e313938bf8a7b0704053232463736bf8a7c06040431382e35bf8a7d06040431382e35bf8a7e03020100bf8a7f03020100bf8b0003020100bf8b0103020100bf8b0203020100bf8b0303020100bf8b0403020101bf8b0503020100bf8b0a0f040d32322e362e37362e302e302c30bf8b0b0f040d32322e362e37362e302e302c30bf8b0c0f040d32322e362e37362e302e302c30bf88020a04086970686f6e656f73",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.2, name=Unknown OID)>": "3024a1220420e981b5632c51c8c2dd318dcd448ab3523a2945903e85c375dc599b1efac1091b",
+      "certificate_subject": "<Name(CN=5f63050253be478b0fe59c5ac3d9188cf7409273cbc4b0c580d36981b049aa7d,OU=AAA Certification,O=Apple Inc.,ST=California)>",
+      "certificate_issuer": "<Name(CN=Apple App Attestation CA 1,O=Apple Inc.,ST=California)>",
+      "certificate_valid_from": "2025-10-07T06:47:25",
+      "certificate_valid_to": "2026-04-15T14:18:25",
+      "certificate_serial_number": "1759906045630",
+      "rp_id_hash": "f8ccebff7a3acbe833f7105b559ff6e5c6b9fc41237a923f9c7cd34d7d6a46d9",
+      "flags": 64,
+      "sign_count": 0,
+      "aaguid": "617070617474657374646576656c6f70",
+      "attested_credential_data_present": true
+    }
+  },
+  "1Hz7nULYEQLziZ4cOFiMjpVWaG9a/CBq6Rewa2MwY3Q=": {
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEtCgnY1MiCRW/dXVGNSyEbA28D9cm\nU3IPozboVqCky4IUr06knaMgbxhGC404Rylg/07OcW7D5deQUyh7Hf+tEA==\n-----END PUBLIC KEY-----\n",
+    "device_posture": {
+      "unknown_<ObjectIdentifier(oid=2.5.29.19, name=basicConstraints)>": "<BasicConstraints(ca=False, path_length=None)>",
+      "unknown_<ObjectIdentifier(oid=2.5.29.15, name=keyUsage)>": "<KeyUsage(digital_signature=True, content_commitment=True, key_encipherment=True, data_encipherment=True, key_agreement=False, key_cert_sign=False, crl_sign=False, encipher_only=False, decipher_only=False)>",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.5, name=Unknown OID)>": "308189a40302010abf893003020101bf893103020100bf893203020101bf893303020101bf89342a04284a3557414637383532352e636f6d2e70726f74656374696f6e2e73646b2e43656e737573504f4332a5060404736b7320bf893603020105bf893703020100bf893903020100bf893a03020100bf893b03020100aa03020100bf893c060204736b7320",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.7, name=Unknown OID)>": "3081bcbf8a7806040431382e35bf885003020102bf8a79090407312e302e313938bf8a7b0704053232463736bf8a7c06040431382e35bf8a7d06040431382e35bf8a7e03020100bf8a7f03020100bf8b0003020100bf8b0103020100bf8b0203020100bf8b0303020100bf8b0403020101bf8b0503020100bf8b0a0f040d32322e362e37362e302e302c30bf8b0b0f040d32322e362e37362e302e302c30bf8b0c0f040d32322e362e37362e302e302c30bf88020a04086970686f6e656f73",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.2, name=Unknown OID)>": "3024a12204203a331603f4261477df5aeb2a564a19e533fc214371acf4686f396cfe55f623a9",
+      "certificate_subject": "<Name(CN=d47cfb9d42d81102f3899e1c38588c8e9556686f5afc206ae917b06b63306374,OU=AAA Certification,O=Apple Inc.,ST=California)>",
+      "certificate_issuer": "<Name(CN=Apple App Attestation CA 1,O=Apple Inc.,ST=California)>",
+      "certificate_valid_from": "2025-10-07T06:50:15",
+      "certificate_valid_to": "2026-05-21T08:56:15",
+      "certificate_serial_number": "1759906215752",
+      "rp_id_hash": "f8ccebff7a3acbe833f7105b559ff6e5c6b9fc41237a923f9c7cd34d7d6a46d9",
+      "flags": 64,
+      "sign_count": 0,
+      "aaguid": "617070617474657374646576656c6f70",
+      "attested_credential_data_present": true
+    }
+  },
+  "Test:tesd": {
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEtCgnY1MiCRW/dXVGNSyEbA28D9cm\nU3IPozboVqCky4IUr06knaMgbxhGC404Rylg/07OcW7D5deQUyh7Hf+tEA==\n-----END PUBLIC KEY-----\n",
+    "others": {
+      "unknown_<ObjectIdentifier(oid=2.5.29.19, name=basicConstraints)>": "<BasicConstraints(ca=False, path_length=None)>",
+      "unknown_<ObjectIdentifier(oid=2.5.29.15, name=keyUsage)>": "<KeyUsage(digital_signature=True, content_commitment=True, key_encipherment=True, data_encipherment=True, key_agreement=False, key_cert_sign=False, crl_sign=False, encipher_only=False, decipher_only=False)>",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.5, name=Unknown OID)>": "308189a40302010abf893003020101bf893103020100bf893203020101bf893303020101bf89342a04284a3557414637383532352e636f6d2e70726f74656374696f6e2e73646b2e43656e737573504f4332a5060404736b7320bf893603020105bf893703020100bf893903020100bf893a03020100bf893b03020100aa03020100bf893c060204736b7320",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.7, name=Unknown OID)>": "3081bcbf8a7806040431382e35bf885003020102bf8a79090407312e302e313938bf8a7b0704053232463736bf8a7c06040431382e35bf8a7d06040431382e35bf8a7e03020100bf8a7f03020100bf8b0003020100bf8b0103020100bf8b0203020100bf8b0303020100bf8b0403020101bf8b0503020100bf8b0a0f040d32322e362e37362e302e302c30bf8b0b0f040d32322e362e37362e302e302c30bf8b0c0f040d32322e362e37362e302e302c30bf88020a04086970686f6e656f73",
+      "unknown_<ObjectIdentifier(oid=1.2.840.113635.100.8.2, name=Unknown OID)>": "3024a12204203a331603f4261477df5aeb2a564a19e533fc214371acf4686f396cfe55f623a9",
+      "certificate_subject": "<Name(CN=d47cfb9d42d81102f3899e1c38588c8e9556686f5afc206ae917b06b63306374,OU=AAA Certification,O=Apple Inc.,ST=California)>",
+      "certificate_issuer": "<Name(CN=Apple App Attestation CA 1,O=Apple Inc.,ST=California)>",
+      "certificate_valid_from": "2025-10-07T06:50:15",
+      "certificate_valid_to": "2026-05-21T08:56:15",
+      "certificate_serial_number": "1759906215752",
+      "rp_id_hash": "f8ccebff7a3acbe833f7105b559ff6e5c6b9fc41237a923f9c7cd34d7d6a46d9",
+      "flags": 64,
+      "sign_count": 0,
+      "aaguid": "617070617474657374646576656c6f70",
+      "attested_credential_data_present": true
+    }
+  }
+}
